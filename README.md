@@ -36,6 +36,8 @@ Each repository has runnable Python, Node.js and cURL examples, real output samp
 | [Google Flights Scraper API](https://github.com/scrape-badger/google-flights-scraper) | Flight offers with prices and times, plus the cheapest fare per date | 2 | 20 |
 | [Google Scholar Scraper API](https://github.com/scrape-badger/google-scholar-scraper) | Papers, citation counts, author profiles and ready-made citations | 5 | 20 |
 | [Google Images Scraper API](https://github.com/scrape-badger/google-images-scraper) | Image results with source pages, thumbnails and original image URLs | 1 | 20 |
+| [Google Video Search Scraper API](https://github.com/scrape-badger/google-video-scraper) | Results of Google's Videos tab for any query, country and language | 1 | 20 |
+| [Google Shorts Scraper API](https://github.com/scrape-badger/google-shorts-scraper) | Short videos from YouTube, TikTok, Instagram and Facebook for any search | 1 | 20 |
 | [Google Patents Scraper API](https://github.com/scrape-badger/google-patents-scraper) | Patent search and full patent records with claims and citations | 2 | 20 |
 | [Google Finance Scraper API](https://github.com/scrape-badger/google-finance-scraper) | Quotes for stocks, indexes, crypto and currencies | 1 | 20 |
 | [Google Lens API](https://github.com/scrape-badger/google-lens-api) | Reverse image search with visual matches, exact matches and product prices | 1 | 20 |
